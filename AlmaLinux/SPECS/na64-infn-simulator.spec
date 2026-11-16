@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 %undefine _disable_source_fetch
 
-%global _pver 0.0.2
-%global _tagver b3f41829e1d6aeb026c77e22ae3e8cf3ee365d32
+%global _pver 0.0.3
+%global _tagver b1bc0cce22266896dba3c481f2a3148bb12eb7e1
 
 %global _sbuilddir %{_builddir}/%{name}-%{version}/geant4/simulation/examples/example_crilin
 %global _cbuilddir %{_builddir}/%{name}-%{version}/build
@@ -57,6 +57,8 @@ rm -rf %{buildroot}
 %{_bindir}/mkgeant4
 
 %changelog
+* Mon Nov 16 2026 Paolo Andreetto <paolo.andreetto@pd.infn.it> - 0.0.3-1
+- Changes for DM
 * Wed Nov 04 2026 Paolo Andreetto <paolo.andreetto@pd.infn.it> - 0.0.2-1
 - New geometries available
 * Mon Nov 02 2026 Paolo Andreetto <paolo.andreetto@pd.infn.it> - 0.0.1-1
